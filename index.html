@@ -1,0 +1,3827 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="TechTrail Academy - Professional HR, Compliance, Workplace Safety and E-Learning Training.">
+    <meta name="keywords" content="HR Compliance, Health and Safety, GDPR, Safeguarding, E-Learning, Professional Development">
+
+    <title>TechTrail Academy | Learn to Code. Build Your Future.</title>
+
+    <style>
+
+        /* =========================================================
+           TECHTRAIL ACADEMY
+           PREMIUM E-LEARNING WEBSITE
+           ========================================================= */
+
+        :root {
+            --navy: #0B1F3A;
+            --blue: #2563EB;
+            --teal: #14B8A6;
+            --white: #FFFFFF;
+            --soft: #F8FAFC;
+            --light-blue: #EEF4FF;
+            --text: #172033;
+            --muted: #64748B;
+            --border: #E2E8F0;
+            --success: #16A34A;
+            --shadow: 0 20px 60px rgba(11, 31, 58, 0.10);
+            --radius: 18px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Inter, Arial, Helvetica, sans-serif;
+            background: var(--white);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button,
+        input,
+        textarea,
+        select {
+            font-family: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        .container {
+            width: min(1180px, 92%);
+            margin: auto;
+        }
+
+        /* =========================================================
+           TOP BAR
+           ========================================================= */
+
+        .top-bar {
+            background: var(--navy);
+            color: #dce7f7;
+            font-size: 13px;
+            padding: 9px 0;
+        }
+
+        .top-bar-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .top-left,
+        .top-right {
+            display: flex;
+            gap: 22px;
+            align-items: center;
+        }
+
+        .top-bar a:hover {
+            color: white;
+        }
+
+        /* =========================================================
+           NAVBAR
+           ========================================================= */
+
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(255,255,255,0.96);
+            backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(226,232,240,0.8);
+        }
+
+        .nav-content {
+            min-height: 78px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-shrink: 0;
+        }
+
+        .brand-logo {
+            width: 45px;
+            height: 45px;
+            border-radius: 13px;
+            background: linear-gradient(135deg, var(--navy), var(--blue));
+            display: grid;
+            place-items: center;
+            color: white;
+            font-weight: 900;
+            font-size: 19px;
+            box-shadow: 0 8px 20px rgba(37,99,235,0.25);
+        }
+
+        .brand-text strong {
+            display: block;
+            font-size: 19px;
+            color: var(--navy);
+            line-height: 1.1;
+        }
+
+        .brand-text span {
+            display: block;
+            font-size: 10px;
+            letter-spacing: 1.2px;
+            color: var(--blue);
+            font-weight: 700;
+            margin-top: 3px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #334155;
+            font-size: 14px;
+            font-weight: 650;
+            transition: 0.25s;
+        }
+
+        .nav-links a:hover {
+            color: var(--blue);
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .login-btn {
+            padding: 10px 17px;
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            color: var(--navy) !important;
+        }
+
+        .login-btn:hover {
+            border-color: var(--blue);
+        }
+
+        .nav-cta {
+            padding: 11px 18px;
+            border-radius: 9px;
+            background: var(--blue);
+            color: white !important;
+        }
+
+        .nav-cta:hover {
+            background: var(--navy) !important;
+        }
+
+        .menu-toggle {
+            display: none;
+            border: 0;
+            background: transparent;
+            font-size: 28px;
+            color: var(--navy);
+            cursor: pointer;
+        }
+
+        /* =========================================================
+           HERO
+           ========================================================= */
+
+        .hero {
+            position: relative;
+            overflow: hidden;
+            background:
+                radial-gradient(circle at 90% 20%, rgba(20,184,166,0.13), transparent 25%),
+                radial-gradient(circle at 75% 80%, rgba(37,99,235,0.12), transparent 30%),
+                linear-gradient(135deg, #f8fbff 0%, #eef4ff 100%);
+            padding: 90px 0 100px;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            width: 450px;
+            height: 450px;
+            border: 1px solid rgba(37,99,235,0.08);
+            border-radius: 50%;
+            right: -180px;
+            top: -150px;
+        }
+
+        .hero-grid {
+            position: relative;
+            display: grid;
+            grid-template-columns: 1.05fr 0.95fr;
+            align-items: center;
+            gap: 70px;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 14px;
+            border-radius: 50px;
+            background: white;
+            color: var(--blue);
+            border: 1px solid #dbe7ff;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            margin-bottom: 22px;
+        }
+
+        .hero-badge span {
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: var(--teal);
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 5vw, 67px);
+            line-height: 1.05;
+            letter-spacing: -2px;
+            color: var(--navy);
+            margin-bottom: 22px;
+        }
+
+        .hero h1 em {
+            color: var(--blue);
+            font-style: normal;
+        }
+
+        .hero-description {
+            max-width: 650px;
+            color: var(--muted);
+            font-size: 17px;
+            margin-bottom: 30px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 13px;
+        }
+
+        .btn {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            padding: 14px 22px;
+            border-radius: 10px;
+            font-size: 14px;
+            font-weight: 750;
+            transition: 0.25s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            color: white;
+            background: var(--blue);
+            box-shadow: 0 10px 25px rgba(37,99,235,0.22);
+        }
+
+        .btn-primary:hover {
+            background: var(--navy);
+            transform: translateY(-2px);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--navy);
+            border: 1px solid var(--border);
+        }
+
+        .btn-secondary:hover {
+            border-color: var(--blue);
+            color: var(--blue);
+        }
+
+        /* Hero visual */
+
+        .hero-visual {
+            position: relative;
+        }
+
+        .dashboard-card {
+            background: white;
+            border: 1px solid rgba(226,232,240,0.8);
+            border-radius: 24px;
+            box-shadow: var(--shadow);
+            padding: 25px;
+            position: relative;
+        }
+
+        .dashboard-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 24px;
+        }
+
+        .dashboard-head h3 {
+            font-size: 17px;
+            color: var(--navy);
+        }
+
+        .verified {
+            color: var(--success);
+            background: #ecfdf5;
+            border-radius: 50px;
+            padding: 6px 10px;
+            font-size: 10px;
+            font-weight: 800;
+        }
+
+        .progress-box {
+            background: var(--soft);
+            border-radius: 15px;
+            padding: 18px;
+            margin-bottom: 15px;
+        }
+
+        .progress-title {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+
+        .progress-title strong {
+            font-size: 13px;
+        }
+
+        .progress-title span {
+            font-size: 12px;
+            color: var(--blue);
+            font-weight: 700;
+        }
+
+        .progress-bar {
+            height: 8px;
+            border-radius: 10px;
+            background: #dbe5f3;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            width: 82%;
+            background: linear-gradient(90deg, var(--blue), var(--teal));
+            border-radius: inherit;
+        }
+
+        .course-mini {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            padding: 14px;
+            border: 1px solid var(--border);
+            border-radius: 13px;
+            margin-top: 12px;
+        }
+
+        .course-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            background: var(--light-blue);
+            color: var(--blue);
+            display: grid;
+            place-items: center;
+            font-weight: 800;
+        }
+
+        .course-mini strong {
+            display: block;
+            font-size: 12px;
+        }
+
+        .course-mini span {
+            color: var(--muted);
+            font-size: 11px;
+        }
+
+        .floating-card {
+            position: absolute;
+            background: white;
+            padding: 15px 18px;
+            border-radius: 13px;
+            box-shadow: 0 15px 40px rgba(11,31,58,0.12);
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .floating-card.one {
+            left: -35px;
+            bottom: 35px;
+        }
+
+        .floating-card.two {
+            right: -25px;
+            top: 45px;
+        }
+
+        .floating-icon {
+            width: 35px;
+            height: 35px;
+            border-radius: 9px;
+            display: grid;
+            place-items: center;
+            background: #e7faf7;
+            color: var(--teal);
+        }
+
+        .floating-card strong {
+            display: block;
+            font-size: 11px;
+        }
+
+        .floating-card span {
+            color: var(--muted);
+            font-size: 10px;
+        }
+
+        /* =========================================================
+           TRUST STRIP
+           ========================================================= */
+
+        .trust-strip {
+            background: white;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .trust-content {
+            min-height: 105px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .trust-item {
+            text-align: center;
+        }
+
+        .trust-item strong {
+            display: block;
+            font-size: 25px;
+            color: var(--navy);
+        }
+
+        .trust-item span {
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        /* =========================================================
+           GENERAL SECTION
+           ========================================================= */
+
+        section {
+            padding: 95px 0;
+        }
+
+        .section-label {
+            display: inline-block;
+            color: var(--blue);
+            font-size: 12px;
+            font-weight: 850;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .section-title {
+            font-size: clamp(32px, 4vw, 46px);
+            color: var(--navy);
+            line-height: 1.15;
+            letter-spacing: -1px;
+            margin-bottom: 15px;
+        }
+
+        .section-description {
+            color: var(--muted);
+            max-width: 670px;
+        }
+
+        .section-heading {
+            margin-bottom: 45px;
+        }
+
+        .center-heading {
+            text-align: center;
+        }
+
+        .center-heading .section-description {
+            margin: auto;
+        }
+
+        /* =========================================================
+           SERVICES
+           ========================================================= */
+
+        .services {
+            background: white;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .service-card {
+            padding: 30px;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            transition: 0.3s;
+            background: white;
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow);
+            border-color: #cddcff;
+        }
+
+        .service-number {
+            color: #cbd5e1;
+            font-size: 12px;
+            font-weight: 800;
+            float: right;
+        }
+
+        .service-icon {
+            width: 52px;
+            height: 52px;
+            border-radius: 13px;
+            background: var(--light-blue);
+            color: var(--blue);
+            display: grid;
+            place-items: center;
+            font-size: 21px;
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            font-size: 18px;
+            color: var(--navy);
+            margin-bottom: 10px;
+        }
+
+        .service-card p {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        /* =========================================================
+           ABOUT
+           ========================================================= */
+
+        .about {
+            background: var(--soft);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 75px;
+            align-items: center;
+        }
+
+        .about-visual {
+            position: relative;
+        }
+
+        .about-main-card {
+            min-height: 450px;
+            border-radius: 25px;
+            background: linear-gradient(145deg, var(--navy), #173d70);
+            padding: 40px;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-main-card::before {
+            content: "";
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            border: 55px solid rgba(255,255,255,0.05);
+            border-radius: 50%;
+            right: -130px;
+            top: -110px;
+        }
+
+        .about-main-card::after {
+            content: "";
+            position: absolute;
+            width: 180px;
+            height: 180px;
+            border: 35px solid rgba(20,184,166,0.08);
+            border-radius: 50%;
+            left: -80px;
+            bottom: -70px;
+        }
+
+        .about-label {
+            color: #9ec3ff;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .about-main-card h3 {
+            font-size: 32px;
+            line-height: 1.15;
+            margin: 18px 0;
+            position: relative;
+            z-index: 2;
+        }
+
+        .about-main-card p {
+            color: #c9d8ee;
+            font-size: 14px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .about-checks {
+            margin-top: 35px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .about-check {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin: 13px 0;
+            font-size: 13px;
+            color: #e6eefb;
+        }
+
+        .check {
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            background: rgba(20,184,166,0.18);
+            color: #5eead4;
+            font-size: 11px;
+        }
+
+        .about-content p {
+            color: var(--muted);
+            font-size: 15px;
+            margin-bottom: 18px;
+        }
+
+        .about-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .feature {
+            padding: 16px;
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+        }
+
+        .feature strong {
+            display: block;
+            font-size: 13px;
+            margin-bottom: 3px;
+        }
+
+        .feature span {
+            color: var(--muted);
+            font-size: 11px;
+        }
+
+        /* =========================================================
+           COURSES
+           ========================================================= */
+
+        .courses {
+            background: white;
+        }
+
+        .course-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .course-card {
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            overflow: hidden;
+            background: white;
+            transition: 0.3s;
+        }
+
+        .course-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow);
+        }
+
+        .course-cover {
+            height: 175px;
+            padding: 25px;
+            background: linear-gradient(135deg, var(--navy), #17467d);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .course-cover::after {
+            content: "";
+            position: absolute;
+            width: 150px;
+            height: 150px;
+            border: 25px solid rgba(255,255,255,0.06);
+            border-radius: 50%;
+            right: -60px;
+            bottom: -65px;
+        }
+
+        .course-category {
+            display: inline-block;
+            font-size: 9px;
+            font-weight: 850;
+            letter-spacing: 1px;
+            background: rgba(255,255,255,0.12);
+            padding: 6px 9px;
+            border-radius: 6px;
+            margin-bottom: 20px;
+        }
+
+        .course-cover h3 {
+            font-size: 19px;
+            line-height: 1.25;
+            max-width: 230px;
+        }
+
+        .course-content {
+            padding: 23px;
+        }
+
+        .course-content p {
+            color: var(--muted);
+            font-size: 12px;
+            margin-bottom: 18px;
+            min-height: 58px;
+        }
+
+        .course-meta {
+            display: flex;
+            gap: 14px;
+            color: var(--muted);
+            font-size: 11px;
+            margin-bottom: 20px;
+        }
+
+        .course-bottom {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .course-level {
+            color: var(--blue);
+            font-size: 11px;
+            font-weight: 800;
+        }
+
+        .enrol-btn {
+            background: var(--blue);
+            color: white;
+            padding: 9px 14px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            font-size: 11px;
+            font-weight: 750;
+        }
+
+        .enrol-btn:hover {
+            background: var(--navy);
+        }
+
+        /* =========================================================
+           WHY US
+           ========================================================= */
+
+        .why-us {
+            background: var(--navy);
+            color: white;
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 70px;
+            align-items: center;
+        }
+
+        .why-us .section-label {
+            color: #5eead4;
+        }
+
+        .why-us .section-title {
+            color: white;
+        }
+
+        .why-us .section-description {
+            color: #aebed4;
+        }
+
+        .why-points {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .why-point {
+            padding: 23px;
+            border: 1px solid rgba(255,255,255,0.1);
+            background: rgba(255,255,255,0.04);
+            border-radius: 14px;
+        }
+
+        .why-point strong {
+            display: block;
+            margin: 12px 0 5px;
+            font-size: 14px;
+        }
+
+        .why-point p {
+            color: #9fb0c7;
+            font-size: 11px;
+        }
+
+        .why-icon {
+            width: 40px;
+            height: 40px;
+            background: rgba(20,184,166,0.12);
+            color: #5eead4;
+            display: grid;
+            place-items: center;
+            border-radius: 10px;
+        }
+
+        /* =========================================================
+           RESOURCES
+           ========================================================= */
+
+        .resources {
+            background: var(--soft);
+        }
+
+        .resource-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .resource-card {
+            padding: 28px;
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+        }
+
+        .resource-type {
+            color: var(--blue);
+            font-size: 10px;
+            font-weight: 850;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .resource-card h3 {
+            margin: 12px 0 10px;
+            font-size: 18px;
+            color: var(--navy);
+        }
+
+        .resource-card p {
+            color: var(--muted);
+            font-size: 12px;
+            margin-bottom: 17px;
+        }
+
+        .read-more {
+            color: var(--blue);
+            font-size: 12px;
+            font-weight: 800;
+        }
+
+        /* =========================================================
+           FAQ
+           ========================================================= */
+
+        .faq {
+            background: white;
+        }
+
+        .faq-container {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid var(--border);
+        }
+
+        .faq-question {
+            width: 100%;
+            border: 0;
+            background: transparent;
+            padding: 21px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            text-align: left;
+            cursor: pointer;
+            font-weight: 750;
+            color: var(--navy);
+            font-size: 14px;
+        }
+
+        .faq-question span {
+            color: var(--blue);
+            font-size: 20px;
+            transition: 0.3s;
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.35s ease;
+        }
+
+        .faq-answer p {
+            color: var(--muted);
+            font-size: 13px;
+            padding-bottom: 20px;
+            max-width: 750px;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 200px;
+        }
+
+        .faq-item.active .faq-question span {
+            transform: rotate(45deg);
+        }
+
+        /* =========================================================
+           CERTIFICATE
+           ========================================================= */
+
+        .certificate {
+            background: linear-gradient(135deg, #eef4ff, #f3fffd);
+        }
+
+        .certificate-box {
+            max-width: 950px;
+            margin: auto;
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 22px;
+            padding: 42px;
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 50px;
+            align-items: center;
+            box-shadow: var(--shadow);
+        }
+
+        .certificate-icon {
+            width: 170px;
+            height: 170px;
+            margin: auto;
+            border-radius: 50%;
+            background: var(--light-blue);
+            border: 12px solid white;
+            box-shadow: 0 0 0 2px #dbe7ff;
+            display: grid;
+            place-items: center;
+            color: var(--blue);
+            font-size: 65px;
+        }
+
+        .certificate-content h2 {
+            color: var(--navy);
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .certificate-content p {
+            color: var(--muted);
+            font-size: 13px;
+            margin-bottom: 22px;
+        }
+
+        .verify-form {
+            display: flex;
+            gap: 10px;
+        }
+
+        .verify-form input {
+            flex: 1;
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            padding: 13px;
+            outline: none;
+        }
+
+        .verify-form input:focus {
+            border-color: var(--blue);
+        }
+
+        /* =========================================================
+           CONTACT
+           ========================================================= */
+
+        .contact {
+            background: var(--soft);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 60px;
+            align-items: start;
+        }
+
+        .contact-details h2 {
+            font-size: 38px;
+            color: var(--navy);
+            line-height: 1.15;
+            margin-bottom: 15px;
+        }
+
+        .contact-details > p {
+            color: var(--muted);
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        .contact-info {
+            display: grid;
+            gap: 16px;
+        }
+
+        .contact-row {
+            display: flex;
+            gap: 13px;
+            align-items: center;
+        }
+
+        .contact-icon {
+            width: 43px;
+            height: 43px;
+            border-radius: 10px;
+            background: white;
+            border: 1px solid var(--border);
+            display: grid;
+            place-items: center;
+            color: var(--blue);
+            flex-shrink: 0;
+        }
+
+        .contact-row strong {
+            display: block;
+            font-size: 12px;
+        }
+
+        .contact-row span {
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 32px;
+            border-radius: 18px;
+            border: 1px solid var(--border);
+            box-shadow: 0 15px 40px rgba(11,31,58,0.06);
+        }
+
+        .form-title {
+            color: var(--navy);
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 11px;
+            font-weight: 800;
+            color: var(--navy);
+            margin-bottom: 7px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            padding: 12px;
+            outline: none;
+            font-size: 12px;
+            color: var(--text);
+            background: white;
+        }
+
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--blue);
+        }
+
+        .submit-btn {
+            width: 100%;
+        }
+
+        /* =========================================================
+           CTA
+           ========================================================= */
+
+        .cta {
+            padding: 70px 0;
+            background: white;
+        }
+
+        .cta-box {
+            background: linear-gradient(135deg, var(--navy), #173d70);
+            border-radius: 25px;
+            padding: 55px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-box::after {
+            content: "";
+            position: absolute;
+            width: 250px;
+            height: 250px;
+            border: 40px solid rgba(20,184,166,0.08);
+            border-radius: 50%;
+            right: -80px;
+            top: -100px;
+        }
+
+        .cta-box h2 {
+            font-size: 35px;
+            line-height: 1.15;
+            margin-bottom: 10px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .cta-box p {
+            color: #b8c8df;
+            font-size: 13px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .cta-button {
+            flex-shrink: 0;
+            background: white;
+            color: var(--navy);
+            position: relative;
+            z-index: 2;
+        }
+
+        .cta-button:hover {
+            background: var(--teal);
+            color: white;
+        }
+
+        /* =========================================================
+           FOOTER
+           ========================================================= */
+
+        footer {
+            background: #071426;
+            color: white;
+            padding: 65px 0 25px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.4fr 1fr 1fr 1fr;
+            gap: 50px;
+        }
+
+        .footer-brand p {
+            color: #8798b0;
+            font-size: 12px;
+            max-width: 310px;
+            margin: 17px 0;
+        }
+
+        .footer-title {
+            font-size: 13px;
+            margin-bottom: 17px;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: #8798b0;
+            font-size: 12px;
+            transition: 0.2s;
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            margin-top: 45px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            color: #64748b;
+            font-size: 11px;
+        }
+
+        /* =========================================================
+           WHATSAPP
+           ========================================================= */
+
+        .whatsapp {
+            position: fixed;
+            right: 22px;
+            bottom: 22px;
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            background: #25D366;
+            color: white;
+            display: grid;
+            place-items: center;
+            font-size: 25px;
+            box-shadow: 0 10px 25px rgba(37,211,102,0.35);
+            z-index: 900;
+            transition: 0.25s;
+        }
+
+        .whatsapp:hover {
+            transform: translateY(-4px) scale(1.03);
+        }
+
+        /* =========================================================
+           MODAL
+           ========================================================= */
+
+        .modal {
+            position: fixed;
+            inset: 0;
+            background: rgba(7,20,38,0.65);
+            backdrop-filter: blur(5px);
+            display: none;
+            place-items: center;
+            z-index: 2000;
+            padding: 20px;
+        }
+
+        .modal.active {
+            display: grid;
+        }
+
+        .modal-box {
+            background: white;
+            width: min(480px, 100%);
+            border-radius: 18px;
+            padding: 30px;
+            position: relative;
+            box-shadow: 0 25px 80px rgba(0,0,0,0.2);
+        }
+
+        .close-modal {
+            position: absolute;
+            right: 18px;
+            top: 15px;
+            border: 0;
+            background: transparent;
+            font-size: 24px;
+            cursor: pointer;
+            color: var(--muted);
+        }
+
+        .modal-box h2 {
+            color: var(--navy);
+            margin-bottom: 8px;
+        }
+
+        .modal-box p {
+            color: var(--muted);
+            font-size: 13px;
+            margin-bottom: 22px;
+        }
+
+        /* =========================================================
+           ANIMATION
+           ========================================================= */
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: 0.7s ease;
+        }
+
+        .reveal.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* =========================================================
+           RESPONSIVE
+           ========================================================= */
+
+        @media (max-width: 1050px) {
+
+            .nav-links {
+                gap: 15px;
+            }
+
+            .hero-grid {
+                gap: 40px;
+            }
+
+            .floating-card.one {
+                left: -10px;
+            }
+
+            .floating-card.two {
+                right: -10px;
+            }
+        }
+
+        @media (max-width: 900px) {
+
+            .top-bar {
+                display: none;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-links,
+            .nav-actions {
+                display: none;
+            }
+
+            .nav-links.mobile-open {
+                display: flex;
+                position: absolute;
+                top: 78px;
+                left: 0;
+                right: 0;
+                background: white;
+                flex-direction: column;
+                padding: 25px;
+                border-bottom: 1px solid var(--border);
+                box-shadow: 0 15px 30px rgba(11,31,58,0.08);
+            }
+
+            .nav-actions.mobile-open {
+                display: flex;
+                position: absolute;
+                top: 360px;
+                left: 0;
+                right: 0;
+                justify-content: center;
+                background: white;
+                padding: 0 25px 25px;
+            }
+
+            .hero-grid,
+            .about-grid,
+            .why-grid,
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                padding-top: 65px;
+            }
+
+            .hero-visual {
+                max-width: 600px;
+                margin: auto;
+                width: 100%;
+            }
+
+            .services-grid,
+            .course-grid,
+            .resource-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .certificate-box {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .verify-form {
+                max-width: 550px;
+                margin: auto;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            .nav-content {
+                min-height: 70px;
+            }
+
+            .brand-text strong {
+                font-size: 16px;
+            }
+
+            .brand-logo {
+                width: 40px;
+                height: 40px;
+            }
+
+            .hero {
+                padding: 55px 0 75px;
+            }
+
+            .hero h1 {
+                font-size: 42px;
+                letter-spacing: -1.5px;
+            }
+
+            .hero-description {
+                font-size: 15px;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+            }
+
+            .dashboard-card {
+                padding: 18px;
+            }
+
+            .floating-card {
+                display: none;
+            }
+
+            section {
+                padding: 70px 0;
+            }
+
+            .services-grid,
+            .course-grid,
+            .resource-grid,
+            .about-features,
+            .why-points {
+                grid-template-columns: 1fr;
+            }
+
+            .trust-content {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                padding: 25px 0;
+            }
+
+            .about-main-card {
+                min-height: 390px;
+                padding: 30px;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-form {
+                padding: 22px;
+            }
+
+            .cta-box {
+                padding: 35px 25px;
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .cta-box h2 {
+                font-size: 28px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+            }
+
+            .verify-form {
+                flex-direction: column;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+
+<!-- =========================================================
+     TOP BAR
+     ========================================================= -->
+
+<div class="top-bar">
+
+    <div class="container top-bar-content">
+
+        <div class="top-left">
+            <span>🌍 Serving Learners & Organisations Worldwide</span>
+        </div>
+
+        <div class="top-right">
+            <a href="mailto:techtrailacademy@gmail.com">
+                techtrailacademy@gmail.com
+            </a>
+
+            <a href="tel:+8801716691436">
+                +880 17-166-91436
+            </a>
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     NAVIGATION
+     ========================================================= -->
+
+<header class="navbar">
+
+    <div class="container nav-content">
+
+        <a href="#home" class="brand">
+
+            <div class="brand-logo">
+                TT
+            </div>
+
+            <div class="brand-text">
+                <strong>TechTrail Academy</strong>
+                <span>LEARNING • COMPLIANCE • DEVELOPMENT</span>
+            </div>
+
+        </a>
+
+
+        <button class="menu-toggle" onclick="toggleMenu()">
+            ☰
+        </button>
+
+
+        <ul class="nav-links" id="navLinks">
+
+            <li>
+                <a href="#home">Home</a>
+            </li>
+
+            <li>
+                <a href="#about">About</a>
+            </li>
+
+            <li>
+                <a href="#courses">Courses</a>
+            </li>
+
+            <li>
+                <a href="#services">Services</a>
+            </li>
+
+            <li>
+                <a href="#resources">Resources</a>
+            </li>
+
+            <li>
+                <a href="#faq">FAQ</a>
+            </li>
+
+            <li>
+                <a href="#contact">Contact</a>
+            </li>
+
+        </ul>
+
+
+        <div class="nav-actions" id="navActions">
+
+            <button
+                class="btn login-btn"
+                onclick="openLogin()">
+                Login
+            </button>
+
+            <a
+                href="#courses"
+                class="btn nav-cta">
+                Explore Courses
+            </a>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- =========================================================
+     HERO
+     ========================================================= -->
+
+<section class="hero" id="home">
+
+    <div class="container hero-grid">
+
+
+        <div class="hero-content reveal">
+
+            <div class="hero-badge">
+                <span></span>
+                PROFESSIONAL ONLINE LEARNING PLATFORM
+            </div>
+
+
+            <h1>
+                Learn to Code.<br>
+                <em>Build Your Future.</em>
+            </h1>
+
+
+            <p class="hero-description">
+
+                TechTrail Academy is a professional learning platform
+                providing practical HR, compliance, workplace and
+                professional development training for learners and
+                organisations worldwide.
+
+            </p>
+
+
+            <div class="hero-buttons">
+
+                <a
+                    href="#courses"
+                    class="btn btn-primary">
+                    Explore Courses →
+                </a>
+
+                <a
+                    href="#about"
+                    class="btn btn-secondary">
+                    Discover TechTrail
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-visual reveal">
+
+            <div class="dashboard-card">
+
+                <div class="dashboard-head">
+
+                    <h3>
+                        Learning Dashboard
+                    </h3>
+
+                    <span class="verified">
+                        ✓ VERIFIED
+                    </span>
+
+                </div>
+
+
+                <div class="progress-box">
+
+                    <div class="progress-title">
+
+                        <strong>
+                            Compliance Learning
+                        </strong>
+
+                        <span>
+                            82%
+                        </span>
+
+                    </div>
+
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                    </div>
+
+                </div>
+
+
+                <div class="course-mini">
+
+                    <div class="course-icon">
+                        HR
+                    </div>
+
+                    <div>
+                        <strong>
+                            HR Compliance Training
+                        </strong>
+
+                        <span>
+                            Professional Development
+                        </span>
+                    </div>
+
+                </div>
+
+
+                <div class="course-mini">
+
+                    <div class="course-icon">
+                        GDPR
+                    </div>
+
+                    <div>
+                        <strong>
+                            Data Protection & GDPR
+                        </strong>
+
+                        <span>
+                            Compliance Training
+                        </span>
+                    </div>
+
+                </div>
+
+
+                <div class="course-mini">
+
+                    <div class="course-icon">
+                        HS
+                    </div>
+
+                    <div>
+                        <strong>
+                            Health & Safety
+                        </strong>
+
+                        <span>
+                            Workplace Training
+                        </span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="floating-card one">
+
+                <div class="floating-icon">
+                    ✓
+                </div>
+
+                <div>
+                    <strong>Certificate Ready</strong>
+                    <span>Verified learning</span>
+                </div>
+
+            </div>
+
+
+            <div class="floating-card two">
+
+                <div class="floating-icon">
+                    ★
+                </div>
+
+                <div>
+                    <strong>Global Learning</strong>
+                    <span>Learn anywhere</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     TRUST / STATS
+     ========================================================= -->
+
+<div class="trust-strip">
+
+    <div class="container trust-content">
+
+        <div class="trust-item">
+            <strong>10+</strong>
+            <span>Professional Courses</span>
+        </div>
+
+        <div class="trust-item">
+            <strong>50+</strong>
+            <span>Learning Topics</span>
+        </div>
+
+        <div class="trust-item">
+            <strong>100%</strong>
+            <span>Online Learning</span>
+        </div>
+
+        <div class="trust-item">
+            <strong>Global</strong>
+            <span>Learning Community</span>
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     ABOUT
+     ========================================================= -->
+
+<section class="about" id="about">
+
+    <div class="container about-grid">
+
+
+        <div class="about-visual reveal">
+
+            <div class="about-main-card">
+
+                <span class="about-label">
+                    About TechTrail Academy
+                </span>
+
+                <h3>
+                    Practical learning for a better professional future.
+                </h3>
+
+                <p>
+                    We make complex topics simple, accessible and
+                    engaging through high-quality learning resources
+                    and structured training.
+                </p>
+
+
+                <div class="about-checks">
+
+                    <div class="about-check">
+                        <span class="check">✓</span>
+                        Practical & accessible learning
+                    </div>
+
+                    <div class="about-check">
+                        <span class="check">✓</span>
+                        Compliance-focused education
+                    </div>
+
+                    <div class="about-check">
+                        <span class="check">✓</span>
+                        Professional development
+                    </div>
+
+                    <div class="about-check">
+                        <span class="check">✓</span>
+                        Global online access
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="about-content reveal">
+
+            <span class="section-label">
+                Who We Are
+            </span>
+
+            <h2 class="section-title">
+                Learning that connects knowledge with real-world practice.
+            </h2>
+
+
+            <p>
+                TechTrail Academy is a professional learning platform
+                dedicated to providing practical training and
+                compliance-focused education for individuals and
+                organisations.
+            </p>
+
+            <p>
+                We aim to make complex topics simple, accessible and
+                engaging through high-quality learning resources and
+                structured training.
+            </p>
+
+            <p>
+                Our goal is to help learners build knowledge, develop
+                essential skills and confidently apply best practices
+                in the workplace.
+            </p>
+
+
+            <div class="about-features">
+
+                <div class="feature">
+                    <strong>Practical Learning</strong>
+                    <span>Focused on useful workplace knowledge.</span>
+                </div>
+
+                <div class="feature">
+                    <strong>Professional Quality</strong>
+                    <span>Structured and engaging training.</span>
+                </div>
+
+                <div class="feature">
+                    <strong>Global Access</strong>
+                    <span>Learn online from anywhere.</span>
+                </div>
+
+                <div class="feature">
+                    <strong>Career Development</strong>
+                    <span>Build confidence and essential skills.</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     SERVICES
+     ========================================================= -->
+
+<section class="services" id="services">
+
+    <div class="container">
+
+        <div class="section-heading center-heading reveal">
+
+            <span class="section-label">
+                What We Offer
+            </span>
+
+            <h2 class="section-title">
+                Professional Training & Compliance Services
+            </h2>
+
+            <p class="section-description">
+                Practical learning solutions designed to support
+                individuals, employees and organisations.
+            </p>
+
+        </div>
+
+
+        <div class="services-grid">
+
+
+            <div class="service-card reveal">
+
+                <span class="service-number">01</span>
+
+                <div class="service-icon">⚖</div>
+
+                <h3>
+                    HR & Compliance Training
+                </h3>
+
+                <p>
+                    Develop knowledge of essential HR responsibilities,
+                    workplace standards and compliance practices.
+                </p>
+
+            </div>
+
+
+            <div class="service-card reveal">
+
+                <span class="service-number">02</span>
+
+                <div class="service-icon">🛡</div>
+
+                <h3>
+                    Workplace Health & Safety
+                </h3>
+
+                <p>
+                    Build awareness of workplace hazards, risk management
+                    and safe working practices.
+                </p>
+
+            </div>
+
+
+            <div class="service-card reveal">
+
+                <span class="service-number">03</span>
+
+                <div class="service-icon">◉</div>
+
+                <h3>
+                    Equality, Diversity & Inclusion
+                </h3>
+
+                <p>
+                    Understand inclusive practice, equality responsibilities
+                    and respectful workplace environments.
+                </p>
+
+            </div>
+
+
+            <div class="service-card reveal">
+
+                <span class="service-number">04</span>
+
+                <div class="service-icon">🔒</div>
+
+                <h3>
+                    Data Protection & GDPR
+                </h3>
+
+                <p>
+                    Learn responsible information handling, privacy and
+                    core data protection principles.
+                </p>
+
+            </div>
+
+
+            <div class="service-card reveal">
+
+                <span class="service-number">05</span>
+
+                <div class="service-icon">♥</div>
+
+                <h3>
+                    Safeguarding & Care
+                </h3>
+
+                <p>
+                    Develop awareness of safeguarding responsibilities,
+                    care practice and person-centred support.
+                </p>
+
+            </div>
+
+
+            <div class="service-card reveal">
+
+                <span class="service-number">06</span>
+
+                <div class="service-icon">↗</div>
+
+                <h3>
+                    Professional Development
+                </h3>
+
+                <p>
+                    Build knowledge, confidence and essential professional
+                    skills through structured e-learning.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     COURSES
+     ========================================================= -->
+
+<section class="courses" id="courses">
+
+    <div class="container">
+
+        <div class="section-heading reveal">
+
+            <span class="section-label">
+                Featured Learning
+            </span>
+
+            <h2 class="section-title">
+                Explore Our Courses
+            </h2>
+
+            <p class="section-description">
+                Build knowledge and confidence with practical,
+                professional and compliance-focused training.
+            </p>
+
+        </div>
+
+
+        <div class="course-grid">
+
+
+            <div class="course-card reveal">
+
+                <div class="course-cover">
+
+                    <span class="course-category">
+                        HR & COMPLIANCE
+                    </span>
+
+                    <h3>
+                        HR Compliance Training
+                    </h3>
+
+                </div>
+
+                <div class="course-content">
+
+                    <p>
+                        Understand essential HR responsibilities,
+                        workplace policies and compliance principles.
+                    </p>
+
+                    <div class="course-meta">
+                        <span>◷ Self-paced</span>
+                        <span>✓ Certificate</span>
+                    </div>
+
+                    <div class="course-bottom">
+
+                        <span class="course-level">
+                            Professional
+                        </span>
+
+                        <button
+                            class="enrol-btn"
+                            onclick="openCourse('HR Compliance Training')">
+                            Enrol Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="course-card reveal">
+
+                <div class="course-cover">
+
+                    <span class="course-category">
+                        WORKPLACE
+                    </span>
+
+                    <h3>
+                        Health & Safety Training
+                    </h3>
+
+                </div>
+
+                <div class="course-content">
+
+                    <p>
+                        Learn essential workplace safety, hazard awareness
+                        and risk management principles.
+                    </p>
+
+                    <div class="course-meta">
+                        <span>◷ Self-paced</span>
+                        <span>✓ Certificate</span>
+                    </div>
+
+                    <div class="course-bottom">
+
+                        <span class="course-level">
+                            Essential
+                        </span>
+
+                        <button
+                            class="enrol-btn"
+                            onclick="openCourse('Health & Safety Training')">
+                            Enrol Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="course-card reveal">
+
+                <div class="course-cover">
+
+                    <span class="course-category">
+                        EQUALITY
+                    </span>
+
+                    <h3>
+                        Equality, Diversity & Inclusion
+                    </h3>
+
+                </div>
+
+                <div class="course-content">
+
+                    <p>
+                        Explore inclusive practice, equality and
+                        respectful workplace cultures.
+                    </p>
+
+                    <div class="course-meta">
+                        <span>◷ Self-paced</span>
+                        <span>✓ Certificate</span>
+                    </div>
+
+                    <div class="course-bottom">
+
+                        <span class="course-level">
+                            Essential
+                        </span>
+
+                        <button
+                            class="enrol-btn"
+                            onclick="openCourse('Equality, Diversity & Inclusion')">
+                            Enrol Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="course-card reveal">
+
+                <div class="course-cover">
+
+                    <span class="course-category">
+                        DATA PROTECTION
+                    </span>
+
+                    <h3>
+                        Data Protection & GDPR
+                    </h3>
+
+                </div>
+
+                <div class="course-content">
+
+                    <p>
+                        Build practical awareness of data protection,
+                        privacy and responsible information handling.
+                    </p>
+
+                    <div class="course-meta">
+                        <span>◷ Self-paced</span>
+                        <span>✓ Certificate</span>
+                    </div>
+
+                    <div class="course-bottom">
+
+                        <span class="course-level">
+                            Professional
+                        </span>
+
+                        <button
+                            class="enrol-btn"
+                            onclick="openCourse('Data Protection & GDPR')">
+                            Enrol Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="course-card reveal">
+
+                <div class="course-cover">
+
+                    <span class="course-category">
+                        SAFEGUARDING
+                    </span>
+
+                    <h3>
+                        Safeguarding Training
+                    </h3>
+
+                </div>
+
+                <div class="course-content">
+
+                    <p>
+                        Develop knowledge of safeguarding responsibilities,
+                        recognising concerns and appropriate responses.
+                    </p>
+
+                    <div class="course-meta">
+                        <span>◷ Self-paced</span>
+                        <span>✓ Certificate</span>
+                    </div>
+
+                    <div class="course-bottom">
+
+                        <span class="course-level">
+                            Essential
+                        </span>
+
+                        <button
+                            class="enrol-btn"
+                            onclick="openCourse('Safeguarding Training')">
+                            Enrol Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="course-card reveal">
+
+                <div class="course-cover">
+
+                    <span class="course-category">
+                        CARE
+                    </span>
+
+                    <h3>
+                        Care & Support Training
+                    </h3>
+
+                </div>
+
+                <div class="course-content">
+
+                    <p>
+                        Learn person-centred approaches and professional
+                        responsibilities within care and support.
+                    </p>
+
+                    <div class="course-meta">
+                        <span>◷ Self-paced</span>
+                        <span>✓ Certificate</span>
+                    </div>
+
+                    <div class="course-bottom">
+
+                        <span class="course-level">
+                            Professional
+                        </span>
+
+                        <button
+                            class="enrol-btn"
+                            onclick="openCourse('Care & Support Training')">
+                            Enrol Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="course-card reveal">
+
+                <div class="course-cover">
+
+                    <span class="course-category">
+                        FIRE SAFETY
+                    </span>
+
+                    <h3>
+                        Fire Safety Training
+                    </h3>
+
+                </div>
+
+                <div class="course-content">
+
+                    <p>
+                        Understand fire risks, prevention, emergency
+                        procedures and workplace responsibilities.
+                    </p>
+
+                    <div class="course-meta">
+                        <span>◷ Self-paced</span>
+                        <span>✓ Certificate</span>
+                    </div>
+
+                    <div class="course-bottom">
+
+                        <span class="course-level">
+                            Essential
+                        </span>
+
+                        <button
+                            class="enrol-btn"
+                            onclick="openCourse('Fire Safety Training')">
+                            Enrol Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="course-card reveal">
+
+                <div class="course-cover">
+
+                    <span class="course-category">
+                        FIRST AID
+                    </span>
+
+                    <h3>
+                        First Aid Training
+                    </h3>
+
+                </div>
+
+                <div class="course-content">
+
+                    <p>
+                        Build essential awareness of first aid principles
+                        and appropriate emergency responses.
+                    </p>
+
+                    <div class="course-meta">
+                        <span>◷ Self-paced</span>
+                        <span>✓ Certificate</span>
+                    </div>
+
+                    <div class="course-bottom">
+
+                        <span class="course-level">
+                            Essential
+                        </span>
+
+                        <button
+                            class="enrol-btn"
+                            onclick="openCourse('First Aid Training')">
+                            Enrol Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="course-card reveal">
+
+                <div class="course-cover">
+
+                    <span class="course-category">
+                        WORKPLACE CULTURE
+                    </span>
+
+                    <h3>
+                        Unconscious Bias Training
+                    </h3>
+
+                </div>
+
+                <div class="course-content">
+
+                    <p>
+                        Explore unconscious bias and its impact on
+                        workplace decisions, relationships and inclusion.
+                    </p>
+
+                    <div class="course-meta">
+                        <span>◷ Self-paced</span>
+                        <span>✓ Certificate</span>
+                    </div>
+
+                    <div class="course-bottom">
+
+                        <span class="course-level">
+                            Professional
+                        </span>
+
+                        <button
+                            class="enrol-btn"
+                            onclick="openCourse('Unconscious Bias Training')">
+                            Enrol Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="course-card reveal">
+
+                <div class="course-cover">
+
+                    <span class="course-category">
+                        PROFESSIONAL DEVELOPMENT
+                    </span>
+
+                    <h3>
+                        Professional Development Training
+                    </h3>
+
+                </div>
+
+                <div class="course-content">
+
+                    <p>
+                        Strengthen professional knowledge, workplace
+                        confidence and essential career skills.
+                    </p>
+
+                    <div class="course-meta">
+                        <span>◷ Self-paced</span>
+                        <span>✓ Certificate</span>
+                    </div>
+
+                    <div class="course-bottom">
+
+                        <span class="course-level">
+                            Advanced
+                        </span>
+
+                        <button
+                            class="enrol-btn"
+                            onclick="openCourse('Professional Development Training')">
+                            Enrol Now
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     WHY TECHTRAIL
+     ========================================================= -->
+
+<section class="why-us">
+
+    <div class="container why-grid">
+
+
+        <div class="reveal">
+
+            <span class="section-label">
+                Why TechTrail Academy
+            </span>
+
+            <h2 class="section-title">
+                Learn with purpose. Grow with confidence.
+            </h2>
+
+            <p class="section-description">
+                Our goal is to provide high-quality, accessible and
+                practical training through engaging e-learning
+                courses and resources.
+            </p>
+
+        </div>
+
+
+        <div class="why-points reveal">
+
+
+            <div class="why-point">
+
+                <div class="why-icon">
+                    ✓
+                </div>
+
+                <strong>
+                    Practical Learning
+                </strong>
+
+                <p>
+                    Learning designed to connect knowledge with
+                    real workplace situations.
+                </p>
+
+            </div>
+
+
+            <div class="why-point">
+
+                <div class="why-icon">
+                    ◈
+                </div>
+
+                <strong>
+                    Quality Resources
+                </strong>
+
+                <p>
+                    Structured and engaging educational resources
+                    for professional development.
+                </p>
+
+            </div>
+
+
+            <div class="why-point">
+
+                <div class="why-icon">
+                    🌍
+                </div>
+
+                <strong>
+                    Worldwide Access
+                </strong>
+
+                <p>
+                    Online learning designed for individuals and
+                    organisations across the world.
+                </p>
+
+            </div>
+
+
+            <div class="why-point">
+
+                <div class="why-icon">
+                    ★
+                </div>
+
+                <strong>
+                    Career Focused
+                </strong>
+
+                <p>
+                    Build knowledge, confidence and skills that
+                    support professional growth.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     RESOURCES / BLOG
+     ========================================================= -->
+
+<section class="resources" id="resources">
+
+    <div class="container">
+
+        <div class="section-heading center-heading reveal">
+
+            <span class="section-label">
+                Learning Resources
+            </span>
+
+            <h2 class="section-title">
+                Knowledge Beyond The Classroom
+            </h2>
+
+            <p class="section-description">
+                Explore useful guides, workplace insights and
+                compliance-focused learning resources.
+            </p>
+
+        </div>
+
+
+        <div class="resource-grid">
+
+
+            <article class="resource-card reveal">
+
+                <span class="resource-type">
+                    Compliance Guide
+                </span>
+
+                <h3>
+                    Understanding HR Compliance
+                </h3>
+
+                <p>
+                    Learn why effective HR compliance matters and
+                    how good workplace practices support organisations.
+                </p>
+
+                <a href="#" class="read-more">
+                    Read Resource →
+                </a>
+
+            </article>
+
+
+            <article class="resource-card reveal">
+
+                <span class="resource-type">
+                    Workplace
+                </span>
+
+                <h3>
+                    Creating Safer Workplaces
+                </h3>
+
+                <p>
+                    Explore practical approaches to workplace safety,
+                    risk awareness and responsible working practices.
+                </p>
+
+                <a href="#" class="read-more">
+                    Read Resource →
+                </a>
+
+            </article>
+
+
+            <article class="resource-card reveal">
+
+                <span class="resource-type">
+                    Professional Development
+                </span>
+
+                <h3>
+                    Building Skills for the Future
+                </h3>
+
+                <p>
+                    Discover ways to develop knowledge, confidence
+                    and skills for continued professional growth.
+                </p>
+
+                <a href="#" class="read-more">
+                    Read Resource →
+                </a>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FAQ
+     ========================================================= -->
+
+<section class="faq" id="faq">
+
+    <div class="container">
+
+        <div class="section-heading center-heading reveal">
+
+            <span class="section-label">
+                FAQ
+            </span>
+
+            <h2 class="section-title">
+                Frequently Asked Questions
+            </h2>
+
+            <p class="section-description">
+                Find answers to some common questions about
+                TechTrail Academy and our learning platform.
+            </p>
+
+        </div>
+
+
+        <div class="faq-container reveal">
+
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+                    Are the courses available online?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        Yes. TechTrail Academy is designed as an online
+                        learning platform, allowing learners to access
+                        training resources from anywhere.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+                    Who can take TechTrail Academy courses?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        Our courses are designed for individuals,
+                        employees, professionals and organisations
+                        looking to develop relevant workplace knowledge
+                        and skills.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+                    Will I receive a certificate?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        Selected courses can provide certificates of
+                        completion. Course-specific certificate details
+                        can be provided on the relevant course page.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+                    Can organisations arrange training?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        Yes. Organisations can contact TechTrail Academy
+                        to discuss training requirements and professional
+                        learning solutions.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+                    How can I contact TechTrail Academy?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+
+                    <p>
+                        You can contact us through the contact form,
+                        email or WhatsApp using the contact details
+                        provided on this website.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     CERTIFICATE VERIFICATION
+     ========================================================= -->
+
+<section class="certificate">
+
+    <div class="container">
+
+        <div class="certificate-box reveal">
+
+
+            <div>
+
+                <div class="certificate-icon">
+                    ✓
+                </div>
+
+            </div>
+
+
+            <div class="certificate-content">
+
+                <span class="section-label">
+                    Certificate Verification
+                </span>
+
+                <h2>
+                    Verify a TechTrail Certificate
+                </h2>
+
+                <p>
+                    Enter a certificate reference number to verify
+                    a learner's certificate. The live verification
+                    system can be connected to a database later.
+                </p>
+
+
+                <div class="verify-form">
+
+                    <input
+                        type="text"
+                        id="certificateNumber"
+                        placeholder="Enter certificate number"
+                    >
+
+                    <button
+                        class="btn btn-primary"
+                        onclick="verifyCertificate()">
+                        Verify
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     CONTACT
+     ========================================================= -->
+
+<section class="contact" id="contact">
+
+    <div class="container contact-grid">
+
+
+        <div class="contact-details reveal">
+
+            <span class="section-label">
+                Get In Touch
+            </span>
+
+            <h2>
+                Let's build better learning experiences.
+            </h2>
+
+            <p>
+                Have a question about a course, training or
+                professional development? Send us a message.
+            </p>
+
+
+            <div class="contact-info">
+
+
+                <div class="contact-row">
+
+                    <div class="contact-icon">
+                        ✉
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Email
+                        </strong>
+
+                        <span>
+                            techtrailacademy@gmail.com
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-row">
+
+                    <div class="contact-icon">
+                        ☎
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Phone
+                        </strong>
+
+                        <span>
+                            +880 17-166-91436
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-row">
+
+                    <div class="contact-icon">
+                        ◉
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Location
+                        </strong>
+
+                        <span>
+                            Global — Serving Learners & Organisations Worldwide
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contact-row">
+
+                    <div class="contact-icon">
+                        W
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            WhatsApp
+                        </strong>
+
+                        <span>
+                            +880 17-166-91436
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <form
+            class="contact-form reveal"
+            onsubmit="submitContact(event)">
+
+            <h3 class="form-title">
+                Send Us an Enquiry
+            </h3>
+
+
+            <div class="form-row">
+
+                <div class="form-group">
+
+                    <label>
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        placeholder="Your full name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        placeholder="Your email address"
+                        required
+                    >
+
+                </div>
+
+            </div>
+
+
+            <div class="form-row">
+
+                <div class="form-group">
+
+                    <label>
+                        Phone Number
+                    </label>
+
+                    <input
+                        type="tel"
+                        placeholder="Your phone number"
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        Enquiry Type
+                    </label>
+
+                    <select required>
+
+                        <option value="">
+                            Select an enquiry
+                        </option>
+
+                        <option>
+                            Course Enquiry
+                        </option>
+
+                        <option>
+                            Training Support
+                        </option>
+
+                        <option>
+                            Organisation Training
+                        </option>
+
+                        <option>
+                            Certificate Verification
+                        </option>
+
+                        <option>
+                            General Enquiry
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>
+                    Message
+                </label>
+
+                <textarea
+                    placeholder="How can we help you?"
+                    required>
+                </textarea>
+
+            </div>
+
+
+            <button
+                type="submit"
+                class="btn btn-primary submit-btn">
+
+                Send Enquiry →
+
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     CTA
+     ========================================================= -->
+
+<section class="cta">
+
+    <div class="container">
+
+        <div class="cta-box reveal">
+
+            <div>
+
+                <h2>
+                    Ready to start learning?
+                </h2>
+
+                <p>
+                    Explore professional training designed to help
+                    you build knowledge and confidence.
+                </p>
+
+            </div>
+
+
+            <a
+                href="#courses"
+                class="btn cta-button">
+
+                Explore Courses →
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FOOTER
+     ========================================================= -->
+
+<footer>
+
+    <div class="container footer-grid">
+
+
+        <div class="footer-brand">
+
+            <a href="#home" class="brand">
+
+                <div class="brand-logo">
+                    TT
+                </div>
+
+                <div class="brand-text">
+
+                    <strong style="color:white;">
+                        TechTrail Academy
+                    </strong>
+
+                    <span>
+                        LEARNING • COMPLIANCE • DEVELOPMENT
+                    </span>
+
+                </div>
+
+            </a>
+
+
+            <p>
+                A professional learning platform dedicated to
+                practical training, compliance education and
+                professional development for a global audience.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h4 class="footer-title">
+                Academy
+            </h4>
+
+            <ul class="footer-links">
+
+                <li>
+                    <a href="#about">About Us</a>
+                </li>
+
+                <li>
+                    <a href="#courses">Courses</a>
+                </li>
+
+                <li>
+                    <a href="#services">Services</a>
+                </li>
+
+                <li>
+                    <a href="#resources">Resources</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+
+        <div>
+
+            <h4 class="footer-title">
+                Support
+            </h4>
+
+            <ul class="footer-links">
+
+                <li>
+                    <a href="#faq">FAQ</a>
+                </li>
+
+                <li>
+                    <a href="#contact">Contact Us</a>
+                </li>
+
+                <li>
+                    <a href="#contact">Training Support</a>
+                </li>
+
+                <li>
+                    <a href="#certificate">Certificate Verification</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+
+        <div>
+
+            <h4 class="footer-title">
+                Legal
+            </h4>
+
+            <ul class="footer-links">
+
+                <li>
+                    <a href="#">Privacy Policy</a>
+                </li>
+
+                <li>
+                    <a href="#">Terms & Conditions</a>
+                </li>
+
+                <li>
+                    <a href="#">Cookie Policy</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+
+    <div class="container footer-bottom">
+
+        <span>
+            © 2026 TechTrail Academy. All Rights Reserved.
+        </span>
+
+        <span>
+            Learn to Code. Build Your Future.
+        </span>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================================================
+     WHATSAPP BUTTON
+     ========================================================= -->
+
+<a
+    href="https://wa.me/8801716691436"
+    target="_blank"
+    class="whatsapp"
+    aria-label="Contact TechTrail Academy on WhatsApp">
+
+    W
+
+</a>
+
+
+<!-- =========================================================
+     LOGIN / ENROL MODAL
+     ========================================================= -->
+
+<div class="modal" id="modal">
+
+    <div class="modal-box">
+
+        <button
+            class="close-modal"
+            onclick="closeModal()">
+            ×
+        </button>
+
+        <h2 id="modalTitle">
+            Welcome to TechTrail Academy
+        </h2>
+
+        <p id="modalText">
+            Enter your details to continue.
+        </p>
+
+
+        <form onsubmit="modalSubmit(event)">
+
+            <div class="form-group">
+
+                <label>
+                    Full Name
+                </label>
+
+                <input
+                    type="text"
+                    placeholder="Your name"
+                    required
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>
+                    Email Address
+                </label>
+
+                <input
+                    type="email"
+                    placeholder="Your email"
+                    required
+                >
+
+            </div>
+
+
+            <button
+                class="btn btn-primary"
+                style="width:100%;"
+                type="submit">
+
+                Continue →
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<!-- =========================================================
+     JAVASCRIPT
+     ========================================================= -->
+
+<script>
+
+
+    /* Mobile Navigation */
+
+    function toggleMenu() {
+
+        document
+            .getElementById("navLinks")
+            .classList
+            .toggle("mobile-open");
+
+        document
+            .getElementById("navActions")
+            .classList
+            .toggle("mobile-open");
+
+    }
+
+
+    /* FAQ */
+
+    const faqQuestions =
+        document.querySelectorAll(".faq-question");
+
+    faqQuestions.forEach(function(question) {
+
+        question.addEventListener("click", function() {
+
+            const item =
+                question.parentElement;
+
+            item.classList.toggle("active");
+
+        });
+
+    });
+
+
+    /* Modal */
+
+    function openLogin() {
+
+        document
+            .getElementById("modalTitle")
+            .textContent =
+            "Login / Register";
+
+        document
+            .getElementById("modalText")
+            .textContent =
+            "Enter your details to access the TechTrail Academy learner area.";
+
+        document
+            .getElementById("modal")
+            .classList
+            .add("active");
+
+    }
+
+
+    function openCourse(courseName) {
+
+        document
+            .getElementById("modalTitle")
+            .textContent =
+            "Enrol in " + courseName;
+
+        document
+            .getElementById("modalText")
+            .textContent =
+            "Enter your details and our team can assist you with this course.";
+
+        document
+            .getElementById("modal")
+            .classList
+            .add("active");
+
+    }
+
+
+    function closeModal() {
+
+        document
+            .getElementById("modal")
+            .classList
+            .remove("active");
+
+    }
+
+
+    document
+        .getElementById("modal")
+        .addEventListener("click", function(event) {
+
+            if (event.target === this) {
+
+                closeModal();
+
+            }
+
+        });
+
+
+    /* Modal Submit */
+
+    function modalSubmit(event) {
+
+        event.preventDefault();
+
+        alert(
+            "Thank you! Your request has been received."
+        );
+
+        closeModal();
+
+    }
+
+
+    /* Contact Form */
+
+    function submitContact(event) {
+
+        event.preventDefault();
+
+        alert(
+            "Thank you! Your enquiry has been submitted successfully."
+        );
+
+        event.target.reset();
+
+    }
+
+
+    /* Certificate */
+
+    function verifyCertificate() {
+
+        const number =
+            document
+                .getElementById("certificateNumber")
+                .value
+                .trim();
+
+        if (!number) {
+
+            alert(
+                "Please enter a certificate number."
+            );
+
+            return;
+
+        }
+
+        alert(
+            "Certificate verification will be connected to the TechTrail Academy database."
+        );
+
+    }
+
+
+    /* Scroll Animation */
+
+    const observer =
+        new IntersectionObserver(
+            function(entries) {
+
+                entries.forEach(function(entry) {
+
+                    if (entry.isIntersecting) {
+
+                        entry.target.classList.add("show");
+
+                    }
+
+                });
+
+            },
+            {
+                threshold: 0.12
+            }
+        );
+
+
+    document
+        .querySelectorAll(".reveal")
+        .forEach(function(element) {
+
+            observer.observe(element);
+
+        });
+
+
+    /* Close mobile menu after clicking link */
+
+    document
+        .querySelectorAll(".nav-links a")
+        .forEach(function(link) {
+
+            link.addEventListener("click", function() {
+
+                document
+                    .getElementById("navLinks")
+                    .classList
+                    .remove("mobile-open");
+
+                document
+                    .getElementById("navActions")
+                    .classList
+                    .remove("mobile-open");
+
+            });
+
+        });
+
+</script>
+
+</body>
+</html>
